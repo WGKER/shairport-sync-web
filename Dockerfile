@@ -1,4 +1,4 @@
-FROM mikebrady/shairport-sync:5.8.1
+FROM mikebrady/shairport-sync:5.8.2
 
 # 复制 webui 并授权
 COPY webui /webui
